@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title data-i18n="meta.title">Diego Rivas Revilla — Portafolio</title>
+    <meta
+      name="description"
+      content="Portafolio personal: proyectos, logros, experiencia docente, voluntariado y un espacio de deseos académicos (ingeniería nuclear y termofísica)."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido" data-i18n="a.skip">Saltar al contenido</a>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="brand">
+          <div class="brand__mark" aria-hidden="true">∑</div>
+          <div class="brand__text">
+            <div class="brand__name">Diego Rivas Revilla</div>
+            <div class="brand__tag" data-i18n="brand.tag">
+              Matemática · Física · Ciencia · Programación
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Secciones">
+          <a class="nav__link" href="#perfil" data-i18n="nav.about">Perfil</a>
+          <a class="nav__link" href="#motivacion" data-i18n="nav.motivation">Deseos</a>
+          <a class="nav__link" href="#logros" data-i18n="nav.achievements">Logros</a>
+          <a class="nav__link" href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+          <a class="nav__link" href="#experiencia" data-i18n="nav.exp">Experiencia</a>
+          <a class="nav__link" href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+          <a class="nav__link" href="#fotos" data-i18n="nav.photos">Fotos</a>
+          <a class="nav__link" href="#contacto" data-i18n="nav.contact">Contacto</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <div class="segmented" role="group" aria-label="Idioma">
+            <button class="segmented__btn is-active" type="button" data-lang="es">ES</button>
+            <button class="segmented__btn" type="button" data-lang="en">EN</button>
+            <button class="segmented__btn" type="button" data-lang="ru">RU</button>
+          </div>
+
+          <button class="btn btn--ghost" type="button" data-theme-toggle>
+            <span class="btn__icon" aria-hidden="true">◐</span>
+            <span data-i18n="btn.theme">Tema</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Portafolio personal</p>
+            <h1 class="hero__title" data-i18n="hero.title">
+              Diego Rivas Revilla — Portafolio
+            </h1>
+            <p class="hero__subtitle" data-i18n="hero.subtitle">
+              Construyo herramientas con programación, disfruto la matemática y la física, y mantengo
+              disciplina con hábitos constantes (como el trote matutino).
+            </p>
+
+            <div class="hero__chips" aria-label="Áreas de interés">
+              <span class="chip" data-i18n="chips.math">Matemática</span>
+              <span class="chip" data-i18n="chips.physics">Física</span>
+              <span class="chip" data-i18n="chips.thermo">Termofísica</span>
+              <span class="chip" data-i18n="chips.science">Ciencia</span>
+              <span class="chip" data-i18n="chips.programming">Programación</span>
+              <span class="chip" data-i18n="chips.running">Trote (mañanas)</span>
+            </div>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#contacto" data-i18n="btn.contact">
+                Contacto
+              </a>
+              <a class="btn btn--secondary" href="#proyectos" data-i18n="btn.projects">
+                Ver proyectos
+              </a>
+              <a
+                class="btn btn--secondary"
+                href="https://github.com/fenyx144"
+                target="_blank"
+                rel="noreferrer"
+                data-i18n="btn.github"
+              >
+                GitHub
+              </a>
+            </div>
+
+            <dl class="hero__facts" aria-label="Datos rápidos">
+              <div class="fact">
+                <dt data-i18n="facts.location.label">Ubicación</dt>
+                <dd>Arequipa, Perú</dd>
+              </div>
+              <div class="fact">
+                <dt data-i18n="facts.languages.label">Idiomas</dt>
+                <dd data-i18n="facts.languages.value">Español · Inglés (intermedio) · Ruso (iniciando)</dd>
+              </div>
+              <div class="fact">
+                <dt data-i18n="facts.focus.label">Enfoque</dt>
+                <dd data-i18n="facts.focus.value">Base sólida + constancia + curiosidad</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__media" aria-label="Presentación visual">
+            <div class="portrait">
+              <div class="portrait__frame">
+                <img
+                  class="portrait__img"
+                  src="./assets/tu-foto-1.jpg"
+                  alt="Foto de Diego Rivas Revilla"
+                  loading="lazy"
+                  onerror="this.closest('.portrait__frame').classList.add('is-missing')"
+                />
+                <div class="portrait__placeholder" aria-hidden="true">
+                  <div class="portrait__placeholder-title" data-i18n="photo.placeholder.title">
+                    Coloca tu foto aquí
+                  </div>
+                  <div class="portrait__placeholder-sub" data-i18n="photo.placeholder.sub">
+                    Foto principal (retrato)
+                  </div>
+                </div>
+              </div>
+
+              <div class="support-tiles" aria-label="Fotos de apoyo">
+                <figure class="tile">
+                  <img
+                    src="./assets/support-math.svg"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <figcaption data-i18n="support.math">Matemática y pensamiento abstracto</figcaption>
+                </figure>
+                <figure class="tile">
+                  <img
+                    src="./assets/support-physics.svg"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <figcaption data-i18n="support.physics">Física, experimentación y rigor</figcaption>
+                </figure>
+                <figure class="tile">
+                  <img
+                    src="./assets/support-running.svg"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <figcaption data-i18n="support.running">Disciplina: trote por las mañanas</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <p class="media-note" data-i18n="support.note">
+              Nota: las “imágenes de apoyo” son SVG locales (sin internet). Puedes reemplazarlas por
+              fotos descargadas con licencia (y crédito).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="perfil">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="about.title">Perfil</h2>
+            <p data-i18n="about.subtitle">
+              Una descripción breve, humana y seria (estilo blog personal).
+            </p>
+          </div>
+
+          <div class="card">
+            <p data-i18n="about.body">
+              Soy una persona curiosa y constante. Disfruto la matemática por su elegancia, la física
+              por su capacidad de explicar la realidad y la programación por convertir ideas en
+              herramientas concretas. Me gusta meditar, contemplar la naturaleza y observar el cielo:
+              esos momentos me recuerdan por qué vale la pena aprender con rigor. Fuera del estudio,
+              me gusta trotar por las mañanas: me ayuda a mantener disciplina y claridad mental.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="motivacion">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="motivation.title">Deseos (Ingeniería Nuclear y Termofísica)</h2>
+            <p data-i18n="motivation.subtitle">
+              Una categoría personal donde explico el “por qué” de mis metas académicas.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card">
+              <h3 data-i18n="motivation.why.title">Por qué Ingeniería Nuclear</h3>
+              <ul class="list">
+                <li data-i18n="motivation.why.1">Me atrae la física aplicada y su impacto real en energía, medicina y tecnología.</li>
+                <li data-i18n="motivation.why.2">Disfruto el rigor matemático y la resolución de problemas complejos.</li>
+                <li data-i18n="motivation.why.3">Busco una formación exigente donde la disciplina y el método importen.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="motivation.russia.title">Por qué Termofísica</h3>
+              <ul class="list">
+                <li data-i18n="motivation.russia.1">Me interesa entender el calor, la energía y los procesos a nivel físico y aplicado.</li>
+                <li data-i18n="motivation.russia.2">Me gusta conectar teoría (modelos) con fenómenos observables.</li>
+                <li data-i18n="motivation.russia.3">Quiero desarrollar intuición física y herramientas matemáticas sólidas.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="motivation.prep.title">Cómo me preparo</h3>
+              <ul class="list">
+                <li data-i18n="motivation.prep.1">Estudio con rutina: teoría + problemas, y registro de avances semanal.</li>
+                <li data-i18n="motivation.prep.2">Uso programación (Python/C++) para practicar lógica y modelar ideas.</li>
+                <li data-i18n="motivation.prep.3">Mantengo disciplina con el trote matutino: energía, enfoque y constancia.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="quote card">
+            <div class="quote__grid">
+              <img class="quote__avatar" src="./assets/support-human.svg" alt="" loading="lazy" />
+              <div>
+                <p class="quote__text" data-i18n="motivation.quote">
+                  “Quiero aprender con rigor y aportar con trabajo constante: ciencia, disciplina y propósito.”
+                </p>
+                <p class="quote__meta muted">
+                  <span data-i18n="motivation.quote.meta">— Diego Rivas Revilla, Arequipa</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 20px">
+            <p class="muted" data-i18n="motivation.nuclear.short">
+              Me gustaría estudiar la energía nuclear: cómo se produce, cómo se controla de forma segura y cómo puede aportar al desarrollo.
+            </p>
+            <p class="muted" data-i18n="motivation.russia.note">
+              También me gustaría conocer Rusia, su cultura y su historia, y aprender en un entorno académico exigente.
+            </p>
+
+            <div class="support-tiles" aria-label="Imágenes de Rusia">
+              <figure class="tile">
+                <img src="./assets/support-russia-1.svg" alt="" loading="lazy" />
+                <figcaption data-i18n="russia.caption.1">Cultura e historia</figcaption>
+              </figure>
+              <figure class="tile">
+                <img src="./assets/support-russia-2.svg" alt="" loading="lazy" />
+                <figcaption data-i18n="russia.caption.2">Arquitectura y ciudades</figcaption>
+              </figure>
+              <figure class="tile">
+                <img src="./assets/support-russia-3.svg" alt="" loading="lazy" />
+                <figcaption data-i18n="russia.caption.3">Naturaleza y estaciones</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="logros">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="achievements.title">Logros</h2>
+            <p data-i18n="achievements.subtitle">
+              Evidencia concreta: rendimiento académico y reconocimientos.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="card">
+              <h3 data-i18n="achievements.ucsp.title">Primer puesto UCSP (2022-02)</h3>
+              <p class="muted" data-i18n="achievements.ucsp.desc">
+                Reconocimiento como mejor alumno del periodo académico 2022-02.
+              </p>
+              <p>
+                <a
+                  class="link"
+                  href="https://ucsp.edu.pe/alumnosdestacados/2022-02/"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-i18n="achievements.ucsp.link"
+                >
+                  Ver reconocimiento (UCSP)
+                </a>
+              </p>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="achievements.art.title">Concurso “Ari Quepay, Molle”</h3>
+              <p class="muted" data-i18n="achievements.art.desc">
+                Ganador del Concurso de Fotografía e Ilustración “Ari Quepay, Molle”.
+              </p>
+              <div class="links-row">
+                <a
+                  class="link"
+                  href="https://web.facebook.com/permalink.php?story_fbid=pfbid02hoX1Mz91wuEdfeWDgkGxnoiGaK2BShcJ4wQkbWTw2L2zXqDSnc3mcQMTiJddZMD2l&id=100084236648089"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-i18n="achievements.art.link1"
+                >
+                  Ver publicación (ilustración)
+                </a>
+                <a
+                  class="link"
+                  href="https://web.facebook.com/permalink.php?story_fbid=pfbid0248YwbDA44LuutnvLqACMxkD69VFSqQPGKickpSgUKNbXrpZQeo7d6EE2cYWbDu4ul&id=100084236648089"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-i18n="achievements.art.link2"
+                >
+                  Ver premiación (fotos)
+                </a>
+              </div>
+              <ul class="list">
+                <li data-i18n="achievements.art.1">Creatividad y composición visual (fotografía/ilustración).</li>
+                <li data-i18n="achievements.art.2">Disciplina para terminar proyectos y presentar resultados.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="habilidades">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="skills.title">Habilidades</h2>
+            <p data-i18n="skills.subtitle">
+              Tecnologías y fortalezas clave (ajústalo a tu experiencia real).
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card">
+              <h3 data-i18n="skills.programming.title">Programación</h3>
+              <ul class="list">
+                <li><strong>C++</strong> — <span data-i18n="skills.programming.cpp">estructuras, OOP, algoritmos</span></li>
+                <li><strong>Python</strong> — <span data-i18n="skills.programming.py">scripts, análisis, automatización</span></li>
+                <li><strong>JavaScript</strong> — <span data-i18n="skills.programming.js">frontend básico, DOM</span></li>
+                <li><strong>PHP</strong> — <span data-i18n="skills.programming.php">backend básico</span></li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="skills.science.title">Ciencia</h3>
+              <ul class="list">
+                <li data-i18n="skills.science.math">Matemática: cálculo, álgebra, resolución de problemas</li>
+                <li data-i18n="skills.science.physics">Física: mecánica, electromagnetismo (ajusta)</li>
+                <li data-i18n="skills.science.method">Método científico: claridad, evidencia, rigor</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="skills.soft.title">Fortalezas personales</h3>
+              <ul class="list">
+                <li data-i18n="skills.soft.discipline">Disciplina y hábitos (trote matutino)</li>
+                <li data-i18n="skills.soft.teaching">Comunicación (experiencia docente)</li>
+                <li data-i18n="skills.soft.learning">Aprendizaje rápido y constancia</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experiencia">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="exp.title">Experiencia</h2>
+            <p data-i18n="exp.subtitle">Lo más relevante, en 3–5 bullets por rol.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline__item card">
+              <div class="timeline__top">
+                <h3>Docente — Academia Omega</h3>
+                <div class="muted">Arequipa · [AÑO–AÑO]</div>
+              </div>
+              <ul class="list">
+                <li data-i18n="exp.omega.1">Clases y asesorías en matemática/física (ajusta cursos).</li>
+                <li data-i18n="exp.omega.2">Planificación de sesiones y ejercicios orientados a resultados.</li>
+                <li data-i18n="exp.omega.3">Acompañamiento a estudiantes con distintos niveles.</li>
+              </ul>
+            </article>
+
+            <article class="timeline__item card">
+              <div class="timeline__top">
+                <h3>Docente — Academia Hopper</h3>
+                <div class="muted">Arequipa · [AÑO–AÑO]</div>
+              </div>
+              <ul class="list">
+                <li data-i18n="exp.hopper.1">Refuerzo académico con enfoque en fundamentos y método.</li>
+                <li data-i18n="exp.hopper.2">Resolución guiada de problemas y evaluación continua.</li>
+                <li data-i18n="exp.hopper.3">Trabajo con metas semanales y seguimiento del progreso.</li>
+              </ul>
+            </article>
+
+            <article class="timeline__item card">
+              <div class="timeline__top">
+                <h3 data-i18n="exp.ffl.title">Voluntariado — Food for Life</h3>
+                <div class="muted" data-i18n="exp.ffl.meta">Venezuela · 2019–2022</div>
+              </div>
+              <ul class="list">
+                <li data-i18n="exp.ffl.1">Servicio comunitario con enfoque en empatía, responsabilidad y trabajo en equipo.</li>
+                <li data-i18n="exp.ffl.2">Participación activa y constancia en actividades coordinadas.</li>
+                <li data-i18n="exp.ffl.3">Aprendizaje práctico de organización, comunicación y apoyo a personas.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="proyectos">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="projects.title">Proyectos</h2>
+            <p data-i18n="projects.subtitle">
+              Selección de trabajos reales (con repositorio). Más proyectos en mi GitHub.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="card project">
+              <h3 data-i18n="projects.quiz.title">QuizUnsa — App de entrenamiento (UNSA)</h3>
+              <p class="muted" data-i18n="projects.quiz.tag">Flutter · Firebase</p>
+              <p data-i18n="projects.quiz.desc">
+                App móvil para practicar preguntas por áreas (Humanidades, Ciencias y Matemáticas), con revisión de respuestas y explicación.
+              </p>
+              <div class="project__links">
+                <a href="https://github.com/fenyx144/Quizz-UNSA" class="link" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </article>
+            <article class="card project">
+              <h3 data-i18n="projects.portal.title">Portal Academia — Sistema administrativo</h3>
+              <p class="muted" data-i18n="projects.portal.tag">PHP · Bootstrap · jQuery</p>
+              <p data-i18n="projects.portal.desc">
+                Sistema web para gestionar cursos, profesores, estudiantes y horarios en academias educativas.
+              </p>
+              <div class="project__links">
+                <a href="https://github.com/fenyx144/portal-academia" class="link" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="fotos">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="gallery.title">Fotos</h2>
+            <p data-i18n="gallery.subtitle">
+              Fotografía como hobby: capturo momentos y naturaleza para admirar el mundo (no profesional).
+            </p>
+          </div>
+
+          <div class="gallery">
+            <figure class="gallery__item card">
+              <img
+                src="./assets/tu-foto-3.jpg"
+                alt="Foto de Diego Rivas Revilla"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-missing')"
+              />
+              <figcaption class="muted" data-i18n="gallery.caption.2">
+                Actividad / voluntariado / naturaleza
+              </figcaption>
+            </figure>
+            <figure class="gallery__item card">
+              <img src="./assets/support-russia-1.svg" alt="" loading="lazy" />
+              <figcaption class="muted" data-i18n="gallery.caption.russia">
+                Rusia (inspiración)
+              </figcaption>
+            </figure>
+
+            <figure class="gallery__item card">
+              <img
+                src="./assets/galeria-1.jpg"
+                alt="Fotografía de naturaleza (galería)"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-missing')"
+              />
+              <figcaption class="muted" data-i18n="gallery.caption.4">
+                Naturaleza 1
+              </figcaption>
+            </figure>
+
+            <figure class="gallery__item card">
+              <img
+                src="./assets/galeria-2.jpg"
+                alt="Fotografía de naturaleza (galería)"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-missing')"
+              />
+              <figcaption class="muted" data-i18n="gallery.caption.5">
+                Naturaleza 2
+              </figcaption>
+            </figure>
+
+            <figure class="gallery__item card">
+              <img
+                src="./assets/galeria-3.jpg"
+                alt="Fotografía de naturaleza (galería)"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-missing')"
+              />
+              <figcaption class="muted" data-i18n="gallery.caption.6">
+                Naturaleza 3
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacto">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="contact.title">Contacto</h2>
+            <p data-i18n="contact.subtitle">
+              Deja vías simples y profesionales. Evita demasiadas redes.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <div class="card">
+              <ul class="list list--compact">
+                <li>
+                  <strong>Email:</strong>
+                  <a class="link" href="mailto:diegorivasrev@gmail.com">diegorivasrev@gmail.com</a>
+                </li>
+                <li><strong>GitHub:</strong> <a class="link" href="https://github.com/fenyx144" target="_blank" rel="noreferrer">github.com/fenyx144</a></li>
+                <li>
+                  <strong>Tel:</strong>
+                  <a class="link" href="tel:+51955140263">+51 955 140 263</a>
+                </li>
+                <li>
+                  <strong>WhatsApp:</strong>
+                  <a class="link" href="https://wa.me/51955140263" target="_blank" rel="noreferrer">+51 955 140 263</a>
+                </li>
+                <!-- LinkedIn opcional: si lo tienes, descomenta y pon tu link
+                <li><strong>LinkedIn:</strong> <a class="link" href="https://www.linkedin.com/in/TU_USUARIO" target="_blank" rel="noreferrer">linkedin.com/in/TU_USUARIO</a></li>
+                -->
+              </ul>
+            </div>
+
+            <div class="card">
+              <p class="muted" data-i18n="contact.short">
+                Gracias por visitar mi portafolio. Si te interesa alguno de mis proyectos, escríbeme.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="muted">© Diego Rivas Revilla</div>
+          <a class="link" href="#contenido" data-i18n="footer.top">Volver arriba</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
+

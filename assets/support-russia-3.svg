@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración: Rusia — naturaleza y estaciones">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ade80" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="32" fill="#0b1020"/>
+  <rect x="24" y="24" width="752" height="552" rx="28" fill="url(#bg3)" opacity="0.8"/>
+
+  <g filter="url(#shadow3)">
+    <rect x="80" y="98" width="640" height="404" rx="24" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+  </g>
+
+  <!-- sun / moon -->
+  <circle cx="620" cy="190" r="34" fill="rgba(255,255,255,0.75)"/>
+  <circle cx="632" cy="182" r="28" fill="rgba(11,16,32,0.22)"/>
+
+  <!-- mountains -->
+  <path d="M110 440 L260 300 L380 420 L460 360 L560 440 Z" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  <path d="M220 440 L340 320 L460 440 Z" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+
+  <!-- snow dots -->
+  <g fill="rgba(255,255,255,0.55)">
+    <circle cx="150" cy="170" r="3"/>
+    <circle cx="210" cy="210" r="2.5"/>
+    <circle cx="260" cy="160" r="2.5"/>
+    <circle cx="330" cy="210" r="3"/>
+    <circle cx="410" cy="170" r="2.5"/>
+    <circle cx="470" cy="220" r="2.5"/>
+    <circle cx="530" cy="160" r="2.5"/>
+  </g>
+
+  <g font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" fill="rgba(255,255,255,0.92)">
+    <text x="120" y="180" font-size="34" font-weight="800" letter-spacing="-0.02em">Naturaleza</text>
+    <text x="120" y="226" font-size="18" fill="rgba(255,255,255,0.78)">Estaciones • paisajes • calma</text>
+  </g>
+</svg>
